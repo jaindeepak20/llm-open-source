@@ -1,1 +1,2 @@
 *.gguf filter=lfs diff=lfs merge=lfs -text
+llama-3.2-3b-instruct-q4_k_m.gguf filter=lfs diff=lfs merge=lfs -text
